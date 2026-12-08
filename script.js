@@ -1,4 +1,5 @@
 import content from "./content/pt-BR.mjs?v=20260916-editorial-1";
+import { initInteractiveHero } from "./hero.mjs?v=20261208-interactive-1";
 import {
   loadGitHubUpdates,
   repositoryUrl,
@@ -156,6 +157,7 @@ function setMenu(open, returnFocus = false) {
 }
 
 document.documentElement.classList.add("js");
+initInteractiveHero(document);
 menuToggle.hidden = false;
 menuToggle.addEventListener("click", () =>
   setMenu(menuToggle.getAttribute("aria-expanded") !== "true"),

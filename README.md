@@ -18,6 +18,9 @@ Acesse http://localhost:4173/. A variável `PORT` permite usar outra porta. Os a
 
 - `index.html`: conteúdo institucional, navegação, case profissional, SEO e dados estruturados.
 - `styles.css`: identidade visual, estados de foco e layouts responsivos.
+- `hero.css`: abertura interativa, direção visual em rosé e refinamento das seções.
+- `hero.mjs`: reações por zona, saudação, teclado/toque e redução de movimento.
+- `assets/hero/`: avatar ilustrado em seis poses; WebP com transparência e fonte PNG.
 - `script.js`: renderização dos destaques, atualizações do GitHub e menu mobile.
 - `content/pt-BR.mjs`: catálogo editorial de projetos e textos das interações em português.
 - `github.mjs`: seleção de projetos, URLs e cliente da API pública do GitHub.
@@ -71,6 +74,17 @@ A página consulta a API pública, sem token, para obter as datas dos repositór
 Português é o idioma principal. Textos dinâmicos, datas e descrições dos projetos estão separados em `content/pt-BR.mjs`. Uma versão em inglês pode reutilizar os mesmos estilos e funções com um catálogo `content/en.mjs` e uma página traduzida. Ao adicioná-la, ajustar `lang`, metadados, canonical e `hreflang`; não há seletor de idioma sem tradução disponível.
 
 ## Qualidade
+
+A abertura usa uma ilustração 3D inspirada na foto pública de Thierry. O cursor
+seleciona três zonas: olhar para cada lado por 2,4 segundos, ou saudação central
+com surpresa, aceno e indicação dos projetos. As poses fazem transições curtas;
+não há reprodução de vídeo nem rastreamento contínuo do cursor.
+
+O avatar é um botão acessível por teclado e toque. A preferência de redução de
+movimento troca a animação por uma pose estática acionada pelo visitante. Fora
+da tela ou com a página em segundo plano, as transições são interrompidas.
+Somente o WebP de aproximadamente 166 KiB é carregado pelo site; o PNG fica como
+fonte editável. A origem da arte e os prompts estão em `assets/hero/README.md`.
 
 ```sh
 npm ci
