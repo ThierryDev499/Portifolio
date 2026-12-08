@@ -1,5 +1,11 @@
 # Thierry hero reactions
 
+The active website artwork is now `thierry-reactions-v2.webp`, refined using the
+candidate's current GitHub profile photo and the earlier close-up. The matching
+source is `thierry-reactions-v2.png`. See [identity-v2.md](identity-v2.md) for the
+reference roles, generation prompt and asset verification. The original V1 files
+below are retained as the previous design.
+
 Created with the built-in `image_gen` tool on 2026-12-08. Identity reference: `../thierry.jpg`. No image-generation API or CLI was used.
 
 ## Files
