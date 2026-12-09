@@ -112,6 +112,8 @@ body { font-family: "DM Sans", system-ui, sans-serif; }
 .case-band .step-number, .case-band .pipeline .icon { color: #d79ab8; }
 .experience-list h3 { letter-spacing: -.02em; }
 .experience-list p { font-size: 16px; }
+.github-profile-portrait { position: relative; display: block; flex: 0 0 64px; width: 64px; height: 64px; overflow: hidden; border-radius: 50%; background: #eee3e8; }
+.github-profile-portrait img { position: absolute; width: 460%; height: auto; max-width: none; left: 50%; top: -32%; transform: translateX(-50%); border-radius: 0; }
 .contact-band { background: #f3e4ec; }
 .contact-layout h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 58px; letter-spacing: -.025em; }
 .button { border-radius: 100px; min-height: 48px; padding-inline: 24px; }
